@@ -21,6 +21,14 @@ Welcome to **Matrix Hazard**, a completely sane JavaScript repository built to m
 
 ## How to run (don't do it)
 
+### Pre-requisites:
+
+- A modern machine with at least 16GB of RAM (32GB if you value peace of mind) or can be 8GB if u would like to burns it.
+
+- Fire extinguisher nearby.
+
+- Node.js installed.
+
 ```bash
 # Safe-ish standard multiplication
 node matrixMultiplication.js
