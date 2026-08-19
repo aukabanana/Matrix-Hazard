@@ -31,3 +31,15 @@ node matrixRisky.js
 # Simulation mode (when you want the drama without the RAM consumption)
 node matrixHazard_simulated.js
 ```
+
+## Known Issues & "Features"
+
+- GitHub hates us: Large file limits exist for a reason, and we found that reason the hard way.
+
+- Fans go BRRRRR: Free room heating during winter while calculating dot products.
+
+- Memory leaks? No, it's called tactical RAM hoarding.
+
+## License
+
+Auka License. If this code burns down your motherboard, we never met.
