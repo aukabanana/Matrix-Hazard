@@ -113674,4 +113674,4 @@ C6 = matrixMultiplication(matrix10000, matrix10000);
 end6 = performance.now();
 
 str = "10000x10000 * 10000x10000 took " + (end6 - start6).toFixed(4) + "ms";
-console.log(str);
+console.log(str + " Got trick!!");
